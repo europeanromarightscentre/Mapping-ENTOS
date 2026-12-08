@@ -1,0 +1,8 @@
+data_v2.json — SHA-256 checksum
+Computed 8 December 2026 by ERRC
+Source: contemporaneous captures of astynomia.gr press releases, Sep 2025–Oct 2026
+
+SHA-256: 9665efbe295bfaeadc28b2a192f255cd75ebebbadce65fb2ae96d06e7bc2b33f
+
+This file attests that data_v2.json in this commit is byte-for-byte
+identical to the copy hashed on the above date.
